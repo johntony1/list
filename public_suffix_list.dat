@@ -12801,6 +12801,10 @@ discourse.diy
 discourse.group
 discourse.team
 
+// Clearlook : https://clearlook.dev
+// Submitted by John Orevba <hello@clearlook.dev>
+clearlook.link
+
 // Clerk : https://www.clerk.dev
 // Submitted by Colin Sidoti <systems@clerk.dev>
 clerk.app
